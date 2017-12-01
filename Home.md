@@ -1,8 +1,13 @@
-## Welcome to the official Picklr Rick wiki! Be prepared for the meme of a lifetime.
+# Welcome to the official Picklr Rick wiki! Be prepared for the meme of a lifetime.
 ***
-Sections:
-	The Start
-  The first meme
+## Sections:
+
+#### In the begining there was only one. One meme. Before all of civilization, politics, or even the world there was only that single meme.
+
+####  A meme so dank it was able to change the course of the universe forever.
+
+#### Alas, the planet of "The Internet" was created from this meme. A planet with a soon to be, long and dark history.
+
   The Creation of /b/ /pol/ and /k/
   /b/ /pol/ and /k/ lived in memes for many years
   The creation of tumblr
